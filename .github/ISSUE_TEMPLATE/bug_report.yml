@@ -1,0 +1,55 @@
+name: Bug report
+description: Report a problem with EconHealth.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Never paste a Discord webhook URL.** Remove webhook URLs and other secrets from logs or configuration before submitting this report.
+  - type: input
+    id: econhealth-version
+    attributes:
+      label: EconHealth version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: server-build
+    attributes:
+      label: Server build
+      description: Copy the Paper or Folia version and build number from the startup log.
+    validations:
+      required: true
+  - type: input
+    id: java-version
+    attributes:
+      label: Java version
+      description: Use the Java version shown in the server startup log.
+    validations:
+      required: true
+  - type: input
+    id: vault-bridge
+    attributes:
+      label: Vault bridge
+      description: Give the name and version of Vault or VaultUnlocked. Enter "None" if it is missing.
+    validations:
+      required: true
+  - type: input
+    id: economy-plugin
+    attributes:
+      label: Economy plugin
+      description: Give the name and version of the economy plugin. Enter "None" if it is missing.
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the steps, what you expected, and what happened.
+    validations:
+      required: true
+  - type: textarea
+    id: relevant-logs
+    attributes:
+      label: Relevant log lines
+      description: Paste only the relevant lines from logs/latest.log and remove any Discord webhook URL.
+      render: text
